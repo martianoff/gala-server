@@ -7,7 +7,7 @@ on:
     branches: [master]
 
 env:
-  GALA_VERSION: "0.112.0"
+  GALA_VERSION: "0.113.0"
 
 jobs:
   build:
